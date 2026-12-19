@@ -3,32 +3,30 @@
 ![MSc](https://img.shields.io/badge/MSc-Cybersecurity%20%40%20UniMi-blue)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 ## About
 
-Aspiring DevSecOps engineer. BSc in Computer Science (UPO), MSc student in Cybersecurity (LM-66) at the University of Milan.
-I work on secure delivery pipelines, container security and distributed systems: automation, authentication, networking and applied cryptography.
+MSc student in Cybersecurity (LM-66) at the University of Milan, with a BSc in Computer Science.
+I build hands-on projects across application & container security, applied cryptography, networking, distributed systems, and AI security.
 
-## Featured projects
+## Featured Projects
 
-- [**Connected Games**](https://github.com/osama-fth/Connected-Games) (university) - Offline-first edge-cloud IoT platform: Spring Boot microservices, Keycloak (OIDC/PKCE), MQTT over TLS with X.509 certificates, Docker Compose
-- [**Simple CI/CD**](https://github.com/osama-fth/Simple-CI-CD) - GitHub Actions pipeline with linting, containerized integration tests and Trivy image scanning on every commit and pull request
-- [**LoadBalancer**](https://github.com/osama-fth/LoadBalancer) - Load balancing with rate limiting on a containerized microservices architecture (Docker Compose, Flask) 
-- [**Go Port Scanner**](https://github.com/osama-fth/PortScanner) - Concurrent TCP port scanner in Go (goroutines, worker pool, timeout handling)
-
-## Also
-
-- [**CrypTool Lab**](https://github.com/osama-fth/cryptool) - Containerized lab to benchmark modern cryptography (AES-256, RSA, Bcrypt) against legacy ciphers
-- [**AiTravelPlanner**](https://github.com/osama-fth/UPO-AppIntelligenti-AiTravelPlanner) (university) - Multi-agent RAG system with guardrails against prompt injection
+- [**Simple CI/CD**](https://github.com/osama-fth/Simple-CI-CD) - Dual GitHub Actions pipelines comparing unprotected CI against 5 security gates (Gitleaks, Semgrep, Trivy SCA/SBOM/IaC/Container, OWASP ZAP) with 0-CVE hardened containers
+- [**Connected Games**](https://github.com/osama-fth/Connected-Games) - Offline-first edge-cloud IoT platform using Spring Boot microservices, Keycloak (OIDC/PKCE), and MQTT over TLS with X.509 certificates
+- [**CrypTool**](https://github.com/osama-fth/CrypTool) - Containerized cryptography lab (FastAPI, Nginx) covering AES-256-GCM, Bcrypt, BB84/Shor/Grover simulations, and NIST post-quantum standards (ML-KEM FIPS 203, ML-DSA FIPS 204)
+- [**AiTravelPlanner**](https://github.com/osama-fth/AiTravelPlanner) - Multi-agent RAG application (FastAPI, SvelteKit, LanceDB) with pre-hook guardrails against prompt injection
+- [**LoadBalancer**](https://github.com/osama-fth/LoadBalancer) - Nginx reverse proxy with Least Connections load balancing and rate limiting over Dockerized Flask services
+- [**PortScanner**](https://github.com/osama-fth/PortScanner) - Concurrent TCP port scanner in Go with configurable worker pools and timeout handling
 
 ## Stack
 
-**DevSecOps:** Docker, Docker Compose, GitHub Actions, Trivy, Linux, Git
-**Languages:** Python, Go, C, Java, PHP, JavaScript, SQL
-**Security and networking:** TCP/IP, OIDC, TLS/X.509, MQTT, applied cryptography
+**Security & DevSecOps:** Docker, Docker Compose, GitHub Actions, Trivy, Semgrep, Gitleaks, OWASP ZAP, Keycloak (OIDC/PKCE), TLS/X.509, Applied & Post-Quantum Cryptography
+**Languages:** Python, Go, Java, JavaScript, C, PHP, SQL, Bash
+**Infrastructure & Backend:** Linux, Nginx, PostgreSQL, FastAPI, Node.js, MQTT
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/osama-foutih) | [Portfolio](https://osama-fth.github.io/Portfolio) | foutihosama@gmail.com
+[Portfolio](https://osama-fth.github.io/Portfolio/) | [LinkedIn](https://www.linkedin.com/in/osama-foutih) | foutihosama@gmail.com
