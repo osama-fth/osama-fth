@@ -18,8 +18,6 @@ I build hands-on projects across application & container security, applied crypt
 - [**Connected Games**](https://github.com/osama-fth/Connected-Games) - Offline-first edge-cloud IoT platform using Spring Boot microservices, Keycloak (OIDC/PKCE), and MQTT over TLS with X.509 certificates
 - [**CrypTool**](https://github.com/osama-fth/CrypTool) - Containerized cryptography lab (FastAPI, Nginx) covering AES-256-GCM, Bcrypt, BB84/Shor/Grover simulations, and NIST post-quantum standards (ML-KEM FIPS 203, ML-DSA FIPS 204)
 - [**AiTravelPlanner**](https://github.com/osama-fth/AiTravelPlanner) - Multi-agent RAG application (FastAPI, SvelteKit, LanceDB) with pre-hook guardrails against prompt injection
-- [**LoadBalancer**](https://github.com/osama-fth/LoadBalancer) - Nginx reverse proxy with Least Connections load balancing and rate limiting over Dockerized Flask services
-- [**PortScanner**](https://github.com/osama-fth/PortScanner) - Concurrent TCP port scanner in Go with configurable worker pools and timeout handling
 
 ## Stack
 
